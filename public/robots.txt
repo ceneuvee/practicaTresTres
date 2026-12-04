@@ -1,3 +1,5 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
+Disallow: /claudio_nistor/# https://www.robotstxt.org/robotstxt.html
+User-agent: *
 Disallow:
